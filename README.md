@@ -1,7 +1,7 @@
 <h1 align="center">Facelab</h1>
 
 <p align="center">Build a photoreal 3D head in your browser, then take it with you as a .glb.<br>
-<a href="https://facelab-3d.vercel.app"><b>Open Facelab → facelab-3d.vercel.app</b></a></p>
+<a href="https://facelab.cc"><b>Open Facelab → facelab.cc</b></a></p>
 
 ![Facelab](facelab.webp)
 
@@ -21,7 +21,7 @@ Your look is saved in your browser, so it is still there when you come back. Wor
 
 ## Try it
 
-Open **[facelab-3d.vercel.app](https://facelab-3d.vercel.app)**. Nothing to install.
+Open **[facelab.cc](https://facelab.cc)**. Nothing to install.
 
 ## Source
 
