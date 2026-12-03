@@ -30,3 +30,11 @@ The source code is private and not licensed for reuse. See [LICENSE](LICENSE).
 ---
 
 Built by [bxzex](https://bxzex.com) · © 2026 bxzex.com
+
+## Using the heads
+
+Facelab and every head made in it are © 2026 bxzex.com. You can use your pictures, .glb and .blend exports in your own projects, games, videos and renders, as long as you credit us where people will see it:
+
+> Made with Facelab by [bxzex.com](https://bxzex.com)
+
+Every export carries this notice inside the file.
